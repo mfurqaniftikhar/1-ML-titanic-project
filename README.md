@@ -71,24 +71,6 @@ pandas
 scikit-learn
 
 joblib
+
 All dependencies are listed in requirements.txt.
-
-🌐 Deployment
-You can deploy your Streamlit app to cloud platforms like:
-
-Streamlit Cloud (https://streamlit.io/cloud)
-
-Heroku
-
-AWS Elastic Beanstalk
-Just push your project to GitHub and link it to your deployment platform. Make sure requirements.txt and titanic_model.pkl are included in the repo.
-
-🙋‍♂️ Author
-AURANG ZAIB
-Email: aurangzaibbrcl@gmail.com
-Data Science & AI SMIT
-
-
-📄 License
-This project is for educational and demonstration purposes.
 
